@@ -2,38 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Jung Bak</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Jung Bak — the sky over Costa Rica, right now.">
+    <meta name="theme-color" content="#0b1430">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="card">
-            <!-- Circular Profile Image -->
-            <img src="images/profile-image.png" alt="Profile Image" class="profile-image">
-            <h1>Jung Bak</h1>
-            <p>Data Engineer</p>
-            <div class="icons">
-                <a href="https://www.linkedin.com/in/jung-bak/" target="_blank" id="linkedin-link" class="icon-link">
-                    <img src="images/linkedin-icon.svg" alt="LinkedIn">
-                </a>
-                <a href="https://github.com/jung-bak" target="_blank" id="github-link" class="icon-link">
-                    <img src="images/github-icon.svg" alt="GitHub">
-                </a>
-                <a href="mailto:jung-bak@outlook.com" id="email-link" class="icon-link">
-                    <img src="images/email-icon.svg" alt="Email">
-                </a>
-            </div>
-            <!-- Welcome Message -->
-            <p class="about-text">
-                Hello, I'm <b>Jung</b>, a dedicated <b>Data Engineer</b> with expertise in <b>Cloud Engineering</b>, specializing in <b>Azure</b> and <b>AWS</b>. I invite you to explore my <b>LinkedIn</b> and <b>resume</b> to learn more about my key achievements and how I can contribute to your organization. Thank you for visiting ^-^ .
-            </p>
-            <!-- Resume Button -->
-            <a href="documents/resume.pdf" download class="resume-button" id="resume-button">Resume</a>
-        </div>
-    </div>
+    <canvas id="sky" aria-hidden="true"></canvas>
+
+    <a class="corner cv" href="documents/resume.pdf" target="_blank" rel="noopener">CV</a>
+
+    <p class="corner place" id="place">San José, Costa Rica</p>
+
     <script src="script.js"></script>
 </body>
 </html>

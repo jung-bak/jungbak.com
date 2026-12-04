@@ -1,36 +1,25 @@
-# Jung Bak's Professional Portfolio
+# jungbak.com
 
-Welcome to the repository for Jung Bak's professional portfolio website. This project showcases my expertise in data engineering, cloud engineering (Azure and AWS), and Business Intelligence. The website includes a brief introduction, links to my social profiles, and a downloadable resume.
+A landing page that does nothing: it shows the sky over San José, Costa Rica, right now.
 
-## Table of Contents
+The colour comes from the real height of the sun over Costa Rica, so every visitor sees the same sky wherever they are: pink at dawn, blue by day, orange at dusk, navy with twinkling stars at night. It changes as slowly as the real sky. A small **CV** button (top-right) opens `documents/resume.pdf`.
 
-- [Overview](#overview)
-- [Features](#features)
-- [Usage](#usage)
-- [Technologies Used](#technologies-used)
+## Previewing other times
 
-## Overview
+- `?t=05:40` shows a time today in Costa Rica
+- `?t=2026-06-21T18:10` shows a date and time in Costa Rica
+- `?demo` plays a whole day in one minute
 
-This website serves as a professional portfolio for Jung Bak, highlighting key achievements and providing a platform for potential employers to learn more about my skills and experience.
+## Running locally
 
-## Features
+It's a static site with no build step:
 
-- A brief introduction with a welcome message
-- Links to LinkedIn, GitHub, and email
-- Downloadable resume
-- Responsive design
-- Fade-in animation on page load
+```sh
+python -m http.server 8000
+```
 
-## Usage
+Then open http://localhost:8000.
 
-- Open the website in your browser to view the portfolio.
-- Click on the LinkedIn, GitHub, and email icons to visit my social profiles or send an email.
-- Click the "Resume" button to download my resume.
+## Hosting
 
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-- [Google Fonts](https://fonts.google.com/) for custom fonts
-- [http-server](https://www.npmjs.com/package/http-server) for serving the website locally
+Served by GitHub Pages. `CNAME` points it at jungbak.com.
